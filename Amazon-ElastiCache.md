@@ -1,0 +1,1 @@
+Armazenamento de dados na memória compatível com Memcached ou Redis gerenciados
