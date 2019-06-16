@@ -1,0 +1,1 @@
+Serviço de banco de dados rápido, escalável, altamente disponível e compatível com o MongoDB.
