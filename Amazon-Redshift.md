@@ -1,0 +1,1 @@
+Um data warehouse rápido, simples e econômico que pode estender consultas para um data lake
