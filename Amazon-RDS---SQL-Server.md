@@ -1,5 +1,5 @@
 
-**Amazon RDS**
+**Amazon RDS - SQL Server**
 
 [Amazon RDS](https://github.com/Wanderson304/AWS-RDS/wiki/Documentação) <br>
 
