@@ -6,6 +6,7 @@ Banco de Dados NoSQL Gerenciado.
 
 [Como modelar com DynamoDB | Zup Insights](https://www.youtube.com/watch?v=kSnpuKr3Ajw) <br>
 [Amazon DynamoDB para Iniciantes - Aprenda Banco NoSQL da AWS](https://www.udemy.com/course/amazon-aws-dynamodb-para-iniciantes/) <br>
+[AWS Lambda & DynamoDB Rest API tutorial (full CRUD)](https://www.youtube.com/watch?v=Pa99PT16tmw) <br>
 
 [Amazon DynamoDB - A Crash Course (Demos Included)](https://www.youtube.com/watch?v=OfZgHXsYqNE) <br>
 [AWS re:Invent 2019: Data modeling with Amazon DynamoDB (CMY304)](https://www.youtube.com/watch?v=DIQVJqiSUkE) <br>
