@@ -20,6 +20,6 @@ Banco de Dados NoSQL Gerenciado.
 [Work with RDS and DynamoDB: AWS with Python and Boto3 Series](https://www.udemy.com/course/aws-with-python-and-boto3-working-with-rds-and-dynamodb/) <br>
 [AWS DynamoDB Schema Design](https://www.youtube.com/watch?v=XvD2FrS5yYM&list=PL9nWRykSBSFi5QD8ssI0W5odL9S0309E2) <br>
 [DynamoDB na prática](https://www.youtube.com/watch?v=5JihdfPwPg8) <br>
-[Curso Criar API com Node + Dynamodb AWS](https://www.youtube.com/playlist?list=PLYT8O-Is3nyyXAVVFs1H1wy3UVnkbTOJ9)
+[Curso Criar API com Node + Dynamodb AWS](https://www.youtube.com/playlist?list=PLYT8O-Is3nyyXAVVFs1H1wy3UVnkbTOJ9) <br>
 [AWS DynamoDB Guides - Everything you need to know about DynamoDB](https://www.youtube.com/playlist?list=PL9nWRykSBSFi5QD8ssI0W5odL9S0309E2)
 
